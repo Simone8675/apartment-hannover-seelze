@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Apartment Seelze bei Hannover</title>
+<meta name="description" content="Datenschutzerklärung für apartment-hannover-seelze.de. Keine Cookies, kein Tracking, keine externen Dienste.">
+<meta name="robots" content="noindex, follow">
+<!-- Der Schalter für die Buchungsstrecke. Dieselbe Datei liest auch die
+     Startseite, damit beide Seiten nie auseinanderlaufen können. -->
+<script src="buchung.js"></script>
+<script>
+  if (typeof BUCHUNG !== 'undefined' && BUCHUNG.AKTIV) {
+    document.documentElement.className += ' buchung-an';
+  }
+</script>
+</head>
+<body>
+<style>
+  /* Farben und Typografie wie index.html */
+  :root {
+    --dark: #434343; --dark-soft: #4E4D4B;
+    --gold: #E5D1A6; --gold-soft: #EFE4C8; --bronze: #8A7134;
+    --ivory: #F7F5F0; --paper: #FFFFFF; --ink: #2F2F2D; --muted: #767268;
+    --line: #E4E1D7; --on-dark: #F2EFE8; --on-dark-muted: #C9C5BA;
+    --sans: "Avenir Next", Avenir, Futura, "Century Gothic", "Trebuchet MS", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: var(--ivory); color: var(--ink);
+         font-family: var(--sans); line-height: 1.65; font-size: 1.0625rem; }
+  a { color: var(--bronze); }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 1.5rem; }
+  .col { max-width: 44rem; }
+
+  h1 { font-weight: 600; letter-spacing: 0.005em; line-height: 1.18;
+       font-size: clamp(1.9rem, 4.4vw, 2.5rem); margin: 0 0 1.3rem; }
+  h2 { font-weight: 600; letter-spacing: 0.005em; font-size: 1.25rem;
+       margin: 2.4rem 0 0.6rem; }
+  h3 { font-weight: 650; font-size: 1rem; margin: 1.4rem 0 0.4rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+  li { margin: 0 0 0.35rem; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.75rem;
+             font-weight: 650; color: var(--bronze); margin: 0 0 1.1rem; }
+  .ph { color: var(--bronze); border-bottom: 1px dashed var(--bronze); }
+  .lead { color: var(--muted); }
+
+  /* Abschnitte, die vom Schalter in buchung.js abhängen.
+     Standard: Buchungsstrecke aus. Steht sie auf true, setzt das
+     Skript im Kopf die Klasse "buchung-an" und es dreht sich um. */
+  [data-buchung="an"] { display: none; }
+  .buchung-an [data-buchung="an"] { display: revert; }
+  .buchung-an [data-buchung="aus"] { display: none; }
+
+  /* ---- Kopf ---- */
+  .top { background: var(--dark); color: var(--on-dark); }
+  .top-inner { display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; max-width: 76rem; margin: 0 auto; padding: 1.05rem 1.5rem; }
+  .brand { display: flex; align-items: baseline; gap: 0.85rem; flex-wrap: wrap;
+    line-height: 1.2; text-decoration: none; color: inherit; }
+  .brand b { font-weight: 600; font-size: 1.22rem; letter-spacing: 0.012em; }
+  .brand small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--on-dark-muted); padding-left: 0.85rem; border-left: 1px solid rgba(255,255,255,0.25); }
+  .top a.back { color: var(--gold); font-size: 0.95rem; }
+
+  main { padding: 3.2rem 0 3.8rem; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 6px;
+          padding: 1.4rem 1.6rem; margin: 0 0 1.4rem; }
+  .card p:last-child { margin-bottom: 0; }
+  .good { background: var(--paper); border-left: 3px solid var(--bronze);
+          border-radius: 0 6px 6px 0; padding: 1.1rem 1.3rem; margin: 1.4rem 0; }
+  .good p:last-child { margin-bottom: 0; }
+  .note { background: var(--gold-soft); border: 1px solid var(--gold);
+          border-radius: 6px; padding: 1.1rem 1.3rem; margin: 2rem 0 0; font-size: 0.95rem; }
+  .note p:last-child { margin-bottom: 0; }
+  .btn-widerruf { font-family: var(--sans); font-size: 0.95rem; font-weight: 700;
+    background: var(--dark); color: var(--on-dark); border: 1px solid var(--dark);
+    border-radius: 3px; padding: 0.65rem 1.25rem; cursor: pointer; }
+  .btn-widerruf:hover, .btn-widerruf:focus-visible { background: var(--dark-soft); }
+  #widerrufOk { font-size: 0.95rem; color: var(--bronze); font-weight: 650; }
+  footer .linkbtn { background: none; border: 0; padding: 0; font: inherit;
+    color: var(--gold); text-decoration: underline; cursor: pointer; }
+
+  /* ---- Fuß ---- */
+  footer { background: var(--dark); color: var(--on-dark-muted); padding: 2.6rem 0; font-size: 0.92rem; }
+  .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; }
+  footer b { color: var(--on-dark); font-weight: 650; }
+  footer a { color: var(--gold); }
+  @media (max-width: 700px) {
+    /* Name und Zusatz untereinander, ohne Trennstrich */
+    .brand { flex-direction: column; align-items: flex-start; gap: 0.32rem; }
+    .brand small { padding-left: 0; border-left: none; }
+  }
+  @media (max-width: 560px) { .top a.back { display: none; } }
+</style>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html">
+      <b>Apartment Seelze</b>
+      <small>bei Hannover · möbliert auf Zeit</small>
+    </a>
+    <a class="back" href="index.html">Zurück zur Startseite</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap col">
+    <p class="eyebrow">Rechtliches</p>
+    <h1>Datenschutz</h1>
+    <p class="lead" data-buchung="aus">Diese Website kommt ohne Cookies, ohne Tracking
+      und ohne externe Dienste aus. Nachfolgend steht, welche Daten trotzdem anfallen
+      und warum.</p>
+    <p class="lead" data-buchung="an">Diese Website verfolgt Sie nicht. Nur der
+      Buchungskalender kommt von einem fremden Anbieter — und der wird erst geladen,
+      wenn Sie es erlauben. Nachfolgend steht, welche Daten anfallen und warum.</p>
+
+    <div class="good" data-buchung="aus">
+      <p><b>Das Wichtigste vorweg:</b> Wir setzen keine Cookies. Wir binden keine
+        Schriftarten, Karten, Videos oder Analysedienste von fremden Servern ein.
+        Es gibt keine Werbenetzwerke und kein Nutzerprofil. Deshalb finden Sie hier
+        auch kein Zustimmungsbanner — es gibt nichts zuzustimmen.</p>
+    </div>
+    <div class="good" data-buchung="an">
+      <p><b>Das Wichtigste vorweg:</b> Wir binden keine Schriftarten, Karten, Videos
+        oder Analysedienste von fremden Servern ein. Es gibt keine Werbenetzwerke,
+        kein Nutzerprofil und keine Auswertung Ihres Verhaltens. Cookies gibt es nur
+        an einer einzigen Stelle: im Buchungskalender — und der lädt erst, wenn Sie
+        zustimmen. Lehnen Sie ab, wird nichts übertragen; anfragen können Sie dann
+        weiterhin per Formular oder E-Mail.</p>
+    </div>
+
+    <h2>Verantwortliche Stelle</h2>
+    <div class="card">
+      <p>Simone Biallas<br>
+        Hermann-Sievers-Weg 4<br>
+        30900 Wedemark<br>
+        E-Mail: <a href="mailto:support@urbanhomerentals.net">support@urbanhomerentals.net</a></p>
+    </div>
+
+    <h2>Aufruf der Website</h2>
+    <p>Beim Aufruf einer Seite überträgt Ihr Browser technisch notwendige Daten an den
+      Server, auf dem diese Website liegt. Diese werden in sogenannten Server-Logfiles
+      gespeichert:</p>
+    <ul>
+      <li>IP-Adresse des anfragenden Geräts</li>
+      <li>Datum und Uhrzeit des Zugriffs</li>
+      <li>Name und Adresse der abgerufenen Datei</li>
+      <li>verwendeter Browser und Betriebssystem</li>
+      <li>zuvor besuchte Seite, sofern übermittelt</li>
+    </ul>
+    <p>Ohne diese Daten kann eine Website technisch nicht ausgeliefert werden.
+      Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO — unser berechtigtes Interesse
+      am sicheren und störungsfreien Betrieb. Eine Zusammenführung mit anderen Daten
+      findet nicht statt.</p>
+
+    <h2>Hosting</h2>
+    <p>Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc.,
+      88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Für Nutzer in der
+      Europäischen Union tritt die GitHub B.V., Amsterdam, Niederlande, als
+      verantwortliche Stelle des Anbieters auf.</p>
+    <p>Dabei können Daten auch in die USA übertragen werden. GitHub ist unter dem
+      EU-US Data Privacy Framework zertifiziert. Die Übermittlung stützt sich daher
+      auf Art. 45 DSGVO in Verbindung mit dem Angemessenheitsbeschluss der
+      Europäischen Kommission, ergänzend auf Standardvertragsklauseln nach
+      Art. 46 DSGVO.</p>
+
+    <h2>Anfrageformular</h2>
+    <p>Das Formular auf der Startseite überträgt Ihre Eingaben <b>nicht</b> über diese
+      Website. Wenn Sie auf „Anfrage senden" klicken, öffnet sich Ihr eigenes
+      E-Mail-Programm mit einer vorbereiteten Nachricht. Erst wenn Sie diese E-Mail
+      selbst absenden, erreichen uns Ihre Daten — auf demselben Weg, als hätten Sie
+      uns von Hand geschrieben. Auf dieser Website werden dabei keine Daten gespeichert
+      oder verarbeitet.</p>
+
+    <h2>Anfragen per E-Mail</h2>
+    <p>Wenn Sie uns schreiben, verarbeiten wir Ihre Angaben — in der Regel Name, Firma,
+      E-Mail-Adresse, Reisezeitraum, Personenzahl und Ihre Nachricht — ausschließlich
+      zur Bearbeitung Ihrer Anfrage.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit die Anfrage auf einen
+      Vertrag abzielt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <p>Wir löschen Ihre Anfrage, sobald sie erledigt ist und keine gesetzlichen
+      Aufbewahrungsfristen entgegenstehen. Kommt eine Buchung zustande, gelten für
+      Rechnungen und Belege die handels- und steuerrechtlichen Fristen von sechs
+      beziehungsweise zehn Jahren.</p>
+
+    <div data-buchung="an">
+      <h2>Einwilligung und Cookies</h2>
+      <p>Von sich aus setzt diese Website keine Cookies. Cookies entstehen nur, wenn
+        Sie den Buchungskalender laden — er stammt von unserem Buchungssystem und
+        braucht sie, um Ihre Auswahl während des Buchungsvorgangs zusammenzuhalten.</p>
+      <p>Deshalb fragen wir vorher. Erst wenn Sie auf „Kalender laden" klicken, wird
+        überhaupt eine Verbindung zu diesem Anbieter aufgebaut. Klicken Sie auf
+        „Ohne Kalender fortfahren", passiert nichts — Sie können das Apartment
+        weiterhin über das Formular oder per E-Mail anfragen.</p>
+      <p>Rechtsgrundlage für das Speichern und Auslesen der Cookies ist Ihre
+        Einwilligung nach § 25 Abs. 1 TDDDG, für die anschließende Verarbeitung
+        Ihrer Daten Art. 6 Abs. 1 lit. a DSGVO.</p>
+
+      <h3 id="widerruf">Einwilligung widerrufen</h3>
+      <p>Sie können Ihre Entscheidung jederzeit ändern: über den Link
+        <b>Cookie-Einstellungen</b> im Fuß der Startseite — oder direkt hier. Nach dem
+        Widerruf wird der Kalender nicht mehr geladen. Der Widerruf wirkt für die
+        Zukunft; was vorher übertragen wurde, bleibt davon unberührt.</p>
+      <p><button type="button" class="btn-widerruf" id="widerrufBtn">Einwilligung
+        jetzt widerrufen</button>
+        <span id="widerrufOk" hidden> &nbsp;Erledigt. Der Buchungskalender wird nicht
+        mehr geladen.</span></p>
+
+      <h3>Was ohne Einwilligung gespeichert wird</h3>
+      <p>Ihre Entscheidung selbst — also ein „ja" oder „nein" — merkt sich Ihr Browser
+        im lokalen Speicher, damit wir Sie nicht bei jedem Besuch erneut fragen. Diese
+        Angabe verlässt Ihr Gerät nicht und enthält nichts über Sie. Sie ist nach
+        § 25 Abs. 2 Nr. 2 TDDDG unbedingt erforderlich und braucht deshalb keine
+        Einwilligung. Löschen Sie die Websitedaten in Ihrem Browser, ist sie weg.</p>
+
+      <h2>Online-Buchung</h2>
+      <p>Die Online-Buchung läuft über unser Buchungssystem <b>Hostaway</b>. Betreiberin
+        ist die Hostaway Opco Oy, eine Gesellschaft finnischen Rechts
+        (Registernummer 3472936-9). Hostaway arbeitet für uns als Auftragsverarbeiterin
+        auf Grundlage eines Vertrags nach Art. 28 DSGVO.</p>
+      <p>Der Kalender wird als Fenster einer fremden Seite in unsere Seite eingebettet.
+        Sobald Sie ihn laden, erhält Hostaway Ihre IP-Adresse, Angaben zu Browser und
+        Gerät sowie die Information, welche Seite Sie aufgerufen haben. Buchen Sie
+        tatsächlich, kommen die Buchungsdaten hinzu: Name, Anschrift, E-Mail-Adresse,
+        Telefonnummer, Reisezeitraum und Zahl der Gäste.</p>
+      <p>Rechtsgrundlage für die Abwicklung der Buchung ist Art. 6 Abs. 1 lit. b DSGVO
+        — die Erfüllung des Beherbergungsvertrags. Für das Laden des Kalenders und die
+        dabei gesetzten Cookies ist es Ihre Einwilligung.</p>
+      <p>Soweit dabei Daten außerhalb der Europäischen Union verarbeitet werden, stützt
+        sich das auf die im Auftragsverarbeitungsvertrag vereinbarten Garantien,
+        insbesondere Standardvertragsklauseln nach Art. 46 DSGVO.</p>
+
+      <h3>Zahlung</h3>
+      <p>Die Zahlung wickelt ein Zahlungsdienstleister ab, der in das Buchungssystem
+        eingebunden ist. Ihre Kartendaten geben Sie dort ein; wir selbst sehen und
+        speichern sie nicht. Wir erhalten nur die Information, ob und in welcher Höhe
+        gezahlt wurde. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.</p>
+      <p><span class="ph">[Vor dem Livegang: den tatsächlich genutzten
+        Zahlungsdienstleister mit vollständiger Anschrift eintragen. Die Angaben
+        stehen im Vertrag beziehungsweise im Auftragsverarbeitungsvertrag. Bei Stripe
+        lautet die Gesellschaft für Europa: Stripe Payments Europe, Limited, Irland.]</span></p>
+
+      <h3>Aufbewahrung</h3>
+      <p>Buchungsdaten bewahren wir so lange auf, wie es für die Abwicklung nötig ist.
+        Für Rechnungen und Belege gelten anschließend die handels- und
+        steuerrechtlichen Fristen von sechs beziehungsweise zehn Jahren.</p>
+    </div>
+
+    <div data-buchung="aus">
+      <h2>Buchung</h2>
+      <p>Eine Online-Buchungsstrecke ist derzeit nicht eingebunden. Anfragen erreichen
+        uns ausschließlich über das Formular oder per E-Mail. Sobald eine
+        Online-Buchung eingerichtet ist, wird dieser Abschnitt um den Buchungs- und
+        Zahlungsdienstleister und die dort verarbeiteten Daten ergänzt.</p>
+    </div>
+
+    <h2>Buchungsportale</h2>
+    <p>Wenn Sie das Apartment über Booking.com oder Airbnb buchen, gelten für den
+      Buchungsvorgang die Datenschutzbestimmungen des jeweiligen Portals. Wir erhalten
+      von dort die für die Beherbergung notwendigen Daten.</p>
+
+    <h2>Ihre Rechte</h2>
+    <p>Sie haben jederzeit das Recht auf Auskunft über die zu Ihrer Person
+      gespeicherten Daten, auf Berichtigung, Löschung, Einschränkung der Verarbeitung,
+      Datenübertragbarkeit sowie ein Widerspruchsrecht gegen Verarbeitungen, die auf
+      einem berechtigten Interesse beruhen. Eine formlose E-Mail genügt.</p>
+
+    <h2>Beschwerderecht</h2>
+    <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns
+      zuständig ist:</p>
+    <div class="card">
+      <p>Der Landesbeauftragte für den Datenschutz Niedersachsen<br>
+        Prinzenstraße 5<br>
+        30159 Hannover<br>
+        <a href="https://www.lfd.niedersachsen.de" rel="noopener">www.lfd.niedersachsen.de</a></p>
+    </div>
+
+    <h2>Stand</h2>
+    <p>August 2026. Diese Erklärung wird angepasst, sobald sich die Website ändert —
+      insbesondere mit dem Einbau der Buchungsstrecke.</p>
+
+    <div class="note">
+      <p data-buchung="aus"><b>Vorbereitet:</b> Die Abschnitte zu Einwilligung, Cookies
+        und Online-Buchung sind bereits geschrieben. Sie erscheinen automatisch, sobald
+        die Buchungsstrecke eingeschaltet wird. Auszufüllen bleibt dann nur der
+        Zahlungsdienstleister.</p>
+      <p data-buchung="an"><b>Noch auszufüllen:</b> der Zahlungsdienstleister
+        im Abschnitt „Online-Buchung" (golden markiert).</p>
+      <p>Diese Erklärung passt zum heutigen Stand der Website und ist sorgfältig
+        erstellt, aber keine Rechtsberatung.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div>
+      <b>Apartment Seelze bei Hannover</b><br>
+      Möbliert wohnen auf Zeit in Seelze bei Hannover<br>
+      <a href="mailto:support@urbanhomerentals.net">support@urbanhomerentals.net</a>
+    </div>
+    <div style="text-align:right">
+      <a href="index.html">Startseite</a> &nbsp;·&nbsp;
+      <a href="impressum.html">Impressum</a>
+      <span data-buchung="an"> &nbsp;·&nbsp;
+        <a href="#widerruf">Cookie-Einstellungen</a>
+      </span><br>
+      <span style="font-size:0.85rem">Auch buchbar über Booking.com und Airbnb</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* Welche Abschnitte gelten, entscheidet die Klasse "buchung-an", die
+     das Skript im Kopf setzt. Hier bleibt nur der Widerrufsknopf. */
+  (function () {
+    if (typeof BUCHUNG === 'undefined' || !BUCHUNG.AKTIV) { return; }
+
+    document.querySelector('meta[name="description"]').setAttribute('content',
+      'Datenschutzerklärung für apartment-hannover-seelze.de. Kein Tracking, ' +
+      'keine Analysedienste. Cookies nur im Buchungskalender, und nur nach Zustimmung.');
+
+    var knopf = document.getElementById('widerrufBtn');
+    knopf.addEventListener('click', function () {
+      try { localStorage.setItem('buchungskalender', 'nein'); } catch (e) {}
+      document.getElementById('widerrufOk').hidden = false;
+      knopf.disabled = true;
+    });
+  })();
+</script>
+</body>
+</html>

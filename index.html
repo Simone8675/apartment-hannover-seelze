@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apartment Seelze bei Hannover · Möbliert wohnen auf Zeit</title>
+<meta name="description" content="Möbliertes 55-m²-Apartment in Seelze bei Hannover. 2 Schlafzimmer, 4 Betten, eigene Küche, Waschtrockner, kostenlos parken. Für Geschäftsreisende, Montageteams und Familien.">
+</head>
+<body>
+<style>
+  /* ============================================================
+     Apartment Seelze bei Hannover
+     Farben und Typografie 1:1 von urbanhomerentals.de übernommen.
+     Eine Ebene = ein Stil: h1/h2 Avenir w600 ls.005em · h3 1.15rem
+     · Kachel-h4 w650 0.98rem · Label caps .75rem w650 ls.16em
+     ============================================================ */
+  :root {
+    --dark: #434343;
+    --dark-soft: #4E4D4B;
+    --gold: #E5D1A6;
+    --gold-soft: #EFE4C8;
+    --bronze: #8A7134;
+    --ivory: #F7F5F0;
+    --paper: #FFFFFF;
+    --ink: #2F2F2D;
+    --muted: #767268;
+    --line: #E4E1D7;
+    --on-dark: #F2EFE8;
+    --on-dark-muted: #C9C5BA;
+    --sans: "Avenir Next", Avenir, Futura, "Century Gothic", "Trebuchet MS", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.65;
+    font-size: 1.0625rem;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--bronze); }
+
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  h1, h2 {
+    font-family: var(--sans);
+    font-weight: 600; letter-spacing: 0.005em; line-height: 1.18;
+    text-wrap: balance; margin: 0 0 1.3rem;
+  }
+  h1 { font-size: clamp(2rem, 5.2vw, 3rem); }
+  h2 { font-size: clamp(1.45rem, 3.4vw, 1.9rem); }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 1.15rem;
+       letter-spacing: 0.005em; margin: 0 0 0.5rem; }
+  p { margin: 0 0 1rem; max-width: 44rem; }
+
+  .eyebrow {
+    text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.75rem;
+    font-weight: 650; color: var(--bronze); margin: 0 0 1.1rem;
+  }
+  /* .ph = von Simone noch zu prüfen oder zu ergänzen */
+  .ph { color: var(--bronze); font-style: normal; border-bottom: 1px dashed var(--bronze); }
+
+  .btn {
+    display: inline-block; background: var(--gold); color: var(--dark);
+    padding: 0.85rem 1.6rem; border-radius: 3px; text-decoration: none;
+    font-family: var(--sans); font-weight: 700; font-size: 1rem;
+    border: 1px solid var(--gold); cursor: pointer;
+  }
+  .btn:hover, .btn:focus-visible { background: var(--gold-soft); border-color: var(--gold-soft); }
+  .btn-outline { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-outline:hover, .btn-outline:focus-visible { background: transparent; border-color: var(--bronze); color: var(--bronze); }
+  .btn-dark { background: var(--dark); color: var(--on-dark); border-color: var(--dark); }
+  .btn-dark:hover, .btn-dark:focus-visible { background: var(--dark-soft); border-color: var(--dark-soft); }
+  .btn-row { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; margin-top: 1.9rem; }
+
+  /* ---- Dunkler Kopfbereich ---- */
+  .top { background: var(--dark); color: var(--on-dark); position: sticky; top: 0; z-index: 30; }
+  .top-inner { display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; max-width: 76rem; margin: 0 auto; padding: 1.05rem 1.5rem; }
+  .brand { display: flex; align-items: baseline; gap: 0.85rem; flex-wrap: wrap; line-height: 1.2; }
+  .brand b { font-family: var(--sans); font-weight: 600; font-size: 1.22rem; letter-spacing: 0.012em; }
+  .brand small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--on-dark-muted); padding-left: 0.85rem; border-left: 1px solid rgba(255,255,255,0.25); }
+  .top .btn { padding: 0.55rem 1.15rem; font-size: 0.95rem; }
+
+  /* ---- Abschnitte ---- */
+  section { padding: 3.5rem 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .sec-intro { color: var(--muted); max-width: 44rem; }
+
+  /* ---- Hero: Foto über die volle Breite, Text darauf ---- */
+  .hero { position: relative; background: var(--ink); overflow: hidden; padding: 0;
+    min-height: clamp(28rem, 46vw, 38rem); display: flex; align-items: center; }
+  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  /* Schleier nur links, wo die Schrift steht — rechts bleibt das Foto klar */
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(97deg,
+      rgba(38,38,36,0.93) 0%, rgba(38,38,36,0.89) 22%, rgba(38,38,36,0.78) 36%,
+      rgba(38,38,36,0.58) 48%, rgba(38,38,36,0.36) 59%, rgba(38,38,36,0.19) 70%,
+      rgba(38,38,36,0.08) 80%, rgba(38,38,36,0.02) 90%, rgba(38,38,36,0) 100%); }
+  /* der seitliche Abstand muss hier stehen, sonst überschreibt er den von .wrap */
+  .hero-inner { position: relative; z-index: 2; padding: 3.4rem 1.5rem; width: 100%; }
+  .hero-text { max-width: 33rem; }
+  .hero h1 { color: #FFFFFF; }
+  .hero .eyebrow { color: var(--gold); }
+  .hero .lede { font-size: 1.15rem; color: #E8E5DD; max-width: 30rem; }
+  .hero .btn-outline { background: rgba(38,38,36,0.38); color: var(--on-dark); border-color: rgba(255,255,255,0.5); }
+  .hero .btn-outline:hover, .hero .btn-outline:focus-visible { border-color: var(--gold); color: var(--gold); }
+  .facts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+  .facts li { font-size: 0.85rem; padding: 0.38rem 0.8rem; border-radius: 3px;
+    background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.3); color: #E8E5DD; }
+  .facts li b { color: #FFFFFF; font-weight: 650; }
+
+  /* ---- Goldband ---- */
+  .strip { background: var(--gold); border-top: none !important; }
+  .strip-h { color: var(--dark); font-family: var(--sans); font-weight: 600;
+    letter-spacing: 0.005em; font-size: clamp(1.45rem, 3.4vw, 1.9rem); line-height: 1.18;
+    max-width: 40rem; margin: 0 0 1.1rem; text-wrap: balance; }
+  .strip .eyebrow { color: var(--dark); }
+  .strip-intro { color: var(--dark); font-size: 1.05rem; line-height: 1.55; max-width: 44rem; margin: 0 0 2rem; }
+  .strip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem 2.5rem; max-width: 68rem; }
+  .strip-grid h3 { color: var(--dark); padding-left: 1.6rem; position: relative; }
+  .strip-grid h3::before { content: "\2713"; position: absolute; left: 0; color: var(--bronze); font-weight: 700; }
+  .strip-grid p { color: var(--dark); font-size: 0.95rem; line-height: 1.55; margin: 0; padding-left: 1.6rem; }
+
+  /* ---- Kacheln ---- */
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.3rem; }
+  .tiles-2 { grid-template-columns: repeat(2, 1fr); max-width: 46rem; }
+  .tile { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.2rem 1.3rem; }
+  .tile h4 { font-family: var(--sans); font-weight: 650; font-size: 0.98rem;
+    letter-spacing: 0.005em; margin: 0 0 0.35rem; color: var(--ink); }
+  .tile p { font-size: 0.92rem; line-height: 1.55; color: var(--muted); margin: 0; }
+  .tile-tag { display: inline-block; text-transform: uppercase; letter-spacing: 0.16em;
+    font-size: 0.75rem; font-weight: 650; color: var(--bronze); margin-bottom: 0.4rem; }
+  .tile-note { border-left: 3px solid var(--bronze); }
+
+  /* ---- Ausstattung ---- */
+  .amen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem 2rem; margin-top: 1.3rem; }
+  .amen h3 { font-size: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--bronze); margin-bottom: 0.3rem; }
+  .amen ul { list-style: none; margin: 0; padding: 0; }
+  .amen li { font-size: 0.95rem; padding: 0.4rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+
+  /* ---- Galerie ---- */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin-top: 1.3rem; }
+  .gallery figure { margin: 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
+  .gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+
+  /* ---- Zweispalter und Datenlisten ---- */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  .kv { list-style: none; margin: 0; padding: 0; }
+  .kv li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line); font-size: 0.98rem; }
+  .kv li span:first-child { color: var(--muted); }
+  .kv li span:last-child { font-weight: 650; text-align: right; }
+
+  /* ---- Buchung und Formular ---- */
+  .booking-slot { border: 2px dashed var(--bronze); background: var(--gold-soft);
+    border-radius: 6px; padding: 1.4rem 1.5rem; margin-top: 1.8rem; }
+  .booking-slot b { display: block; text-transform: uppercase; letter-spacing: 0.16em;
+    font-size: 0.75rem; font-weight: 650; color: var(--bronze); margin-bottom: 0.4rem; }
+  .booking-slot p { margin: 0; font-size: 0.92rem; color: var(--dark); }
+  .form-card { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 1.8rem; }
+  .field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
+  .field label { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.75rem;
+    font-weight: 650; color: var(--muted); }
+  .field input, .field textarea, .field select {
+    font-family: var(--sans); font-size: 1rem; color: var(--ink); background: var(--ivory);
+    border: 1px solid var(--line); border-radius: 3px; padding: 0.7rem 0.8rem; }
+  .field input:focus, .field textarea:focus, .field select:focus {
+    outline: 2px solid var(--bronze); outline-offset: 1px; border-color: var(--bronze); }
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-note { font-size: 0.88rem; color: var(--muted); margin: 0.9rem 0 0; }
+
+  /* ---- Einwilligung: Banner und Ladekarte ----
+     Beides ist unsichtbar, solange die Buchungsstrecke ausgeschaltet ist.
+     Der Schalter dafür steht ganz unten im <script>. */
+  .consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none;
+    background: var(--dark); color: var(--on-dark); border-top: 3px solid var(--gold);
+    box-shadow: 0 -10px 34px rgba(0,0,0,0.28); }
+  .consent.show { display: block; }
+  .consent-inner { max-width: 62rem; margin: 0 auto; padding: 1.6rem 1.5rem; }
+  .consent h2 { color: #FFFFFF; font-family: var(--sans); font-size: 1.12rem;
+    font-weight: 600; letter-spacing: 0.005em; margin: 0 0 0.5rem; }
+  .consent p { color: var(--on-dark-muted); font-size: 0.94rem; line-height: 1.55;
+    margin: 0 0 1.15rem; max-width: 48rem; }
+  .consent a { color: var(--gold); }
+  /* beide Knöpfe gleich groß und gleich auffällig — Ablehnen muss so
+     leicht sein wie Zustimmen, sonst zählt die Einwilligung nicht */
+  .consent-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .consent-btns button { font-family: var(--sans); font-size: 0.95rem; font-weight: 700;
+    padding: 0.72rem 1.4rem; border-radius: 3px; cursor: pointer; min-width: 13rem; }
+  .c-yes { background: var(--gold); color: var(--dark); border: 1px solid var(--gold); }
+  .c-yes:hover, .c-yes:focus-visible { background: var(--gold-soft); border-color: var(--gold-soft); }
+  .c-no { background: rgba(255,255,255,0.10); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.85); }
+  .c-no:hover, .c-no:focus-visible { border-color: var(--gold); color: var(--gold); }
+
+  /* steht im Buchungsbereich, solange der Kalender nicht geladen werden darf */
+  .load-card { background: var(--paper); border: 1px solid var(--line);
+    border-radius: 6px; padding: 1.5rem 1.6rem; margin-top: 1.8rem; }
+  .load-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; font-weight: 650; }
+  .load-card p { margin: 0 0 1.15rem; font-size: 0.93rem; color: var(--muted); }
+  #buchung iframe { display: block; width: 100%; border: 0; border-radius: 6px;
+    margin-top: 1.8rem; background: var(--paper); }
+  footer .linkbtn { background: none; border: 0; padding: 0; font: inherit;
+    color: var(--gold); text-decoration: underline; cursor: pointer; }
+
+  /* ---- Fuß ---- */
+  footer { background: var(--dark); color: var(--on-dark-muted); padding: 2.6rem 0; font-size: 0.92rem; }
+  .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; }
+  footer b { color: var(--on-dark); font-weight: 650; }
+  footer a { color: var(--gold); }
+  footer .ph { color: var(--gold); border-bottom-color: var(--gold); }
+
+  /* ---- Responsiv ---- */
+  @media (max-width: 900px) {
+    .strip-grid, .tiles { grid-template-columns: 1fr 1fr; }
+    .amen { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 760px) {
+    .split { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    /* am Handy Schleier von unten statt von links, sonst wird die Schrift unlesbar */
+    .hero { min-height: 32rem; align-items: flex-end; }
+    .hero::before { background: linear-gradient(to top,
+      rgba(38,38,36,0.95) 0%, rgba(38,38,36,0.88) 45%, rgba(38,38,36,0.55) 75%, rgba(38,38,36,0.35) 100%); }
+    .hero-text { max-width: none; }
+    /* nicht die Decke zeigen, sondern Fenster und Betten */
+    .hero > img { object-position: 62% 78%; }
+  }
+  @media (max-width: 700px) {
+    /* Name und Zusatz untereinander, ohne Trennstrich */
+    .brand { flex-direction: column; align-items: flex-start; gap: 0.32rem; }
+    .brand small { padding-left: 0; border-left: none; }
+  }
+  @media (max-width: 560px) {
+    .strip-grid, .tiles, .tiles-2, .amen, .row-2 { grid-template-columns: 1fr; }
+    .top .btn { display: none; }
+    /* am Handy beide Knöpfe über die volle Breite untereinander */
+    .consent-btns button { min-width: 0; width: 100%; }
+  }
+</style>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <b>Apartment Seelze</b>
+      <small>bei Hannover · möbliert auf Zeit</small>
+    </div>
+    <a href="#anfrage" class="btn">Verfügbarkeit anfragen</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <img src="bilder/hero-7270.jpg" alt="Blick in den hellen Wohnraum mit Balkontür, Esstisch und zwei Einzelbetten">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Seelze bei Hannover · 55 m² · 2 Schlafzimmer</p>
+        <h1>Vier Betten, eigene Küche, kostenlos parken.</h1>
+        <p class="lede">Möbliertes Apartment für Geschäftsreisende, Montageteams und
+          Familien. Ab drei Nächten, gern auch für mehrere Monate.</p>
+        <ul class="facts">
+          <li><b>4</b> Betten</li>
+          <li>Waschtrockner</li>
+          <li>S-Bahn <b>900</b> m</li>
+          <li>Hbf <b>12</b> Min.</li>
+        </ul>
+        <div class="btn-row">
+          <a href="#anfrage" class="btn">Verfügbarkeit anfragen</a>
+          <a href="#ausstattung" class="btn btn-outline">Ausstattung ansehen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GOLDBAND: FÜR FIRMEN ===================== -->
+  <section class="strip">
+    <div class="wrap">
+      <p class="eyebrow">Für Firmen und Montageteams</p>
+      <h2 class="strip-h">Gemacht für Teams, die länger bleiben</h2>
+      <p class="strip-intro">Vier einzelne Schlafplätze, eigene Küche, ein Waschtrockner
+        und eine Rechnung, die Ihre Buchhaltung ohne Rückfragen durchwinkt.</p>
+      <div class="strip-grid">
+        <div>
+          <h3>Vier einzelne Betten</h3>
+          <p>Zwei Zimmer mit je zwei Betten — jeder schläft in seinem eigenen.
+            Auf Wunsch stellen wir sie vor der Anreise zum Doppelbett zusammen.
+            Das größere Zimmer ist zugleich der Wohnraum, mit Esstisch für vier
+            und Zugang zum Balkon.</p>
+        </div>
+        <div>
+          <h3>Waschen und trocknen im Haus</h3>
+          <p>Voll ausgestattete Küche mit Backofen, Kochfeld, großem Kühlschrank mit
+            Gefrierteil und zwei Kaffeemaschinen. Der Waschtrockner wäscht und trocknet
+            in einem Gerät – Arbeitskleidung abends hinein, am nächsten Morgen
+            trocken heraus.</p>
+        </div>
+        <div>
+          <h3>Kostenlos parken</h3>
+          <p>Vor dem Haus liegen ausgewiesene Parkbuchten, kostenfrei und ohne
+            Reservierung. Keine Parkgebühren, keine Parkscheibe — auch für den
+            Firmenwagen oder den Transporter.</p>
+        </div>
+        <div>
+          <h3>Ein Fernseher je Zimmer</h3>
+          <p>In beiden Zimmern hängt ein Smart-TV mit MagentaTV. Wer früh raus muss,
+            geht früh ins Bett — der andere schaut in Ruhe zu Ende.</p>
+        </div>
+        <div>
+          <h3>Ankommen, wann es passt</h3>
+          <p>Der Zugang läuft über eine Schlüsselbox. Wer erst nach Feierabend
+            eintrifft, kommt trotzdem ohne Absprache ins Apartment.</p>
+        </div>
+        <div>
+          <h3>Rechnung auf die Firma</h3>
+          <p>Sie erhalten eine ordentliche Rechnung mit ausgewiesener Umsatzsteuer,
+            auf Wunsch monatlich gesammelt.</p>
+        </div>
+        <div>
+          <h3>Wochen- und Monatspreis</h3>
+          <p>Je länger der Aufenthalt, desto günstiger die Nacht. Ab einem Monat
+            rechnen wir zum Monatspreis ab.</p>
+        </div>
+      </div>
+      <div class="btn-row">
+        <a href="#anfrage" class="btn btn-dark">Angebot für Ihr Team anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FÜR PRIVATREISENDE ===================== -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Für Städtereisen und Familien</p>
+      <h2>Grün wohnen, schnell in der Stadt</h2>
+      <p class="sec-intro">Vom Balkon schauen Sie ins Grüne, mit der S-Bahn stehen Sie in
+        zwölf Minuten am Hauptbahnhof. Die Herrenhäuser Gärten und das SEA LIFE liegen
+        fünf Kilometer entfernt, der Mittellandkanal lädt zum Rudern und Radfahren ein.</p>
+      <div class="tiles tiles-2">
+        <div class="tile">
+          <span class="tile-tag">Platz für alle</span>
+          <h4>Bis zu vier Personen</h4>
+          <p>Zwei getrennte Zimmer, ein Esstisch für alle und eine Küche, in der
+            sich auch für vier kochen lässt. Das größere Zimmer ist Wohn- und
+            Schlafraum zugleich und führt auf den Balkon.</p>
+        </div>
+        <div class="tile">
+          <span class="tile-tag">Mit Hund</span>
+          <h4>Haustiere auf Anfrage</h4>
+          <p>Ihr Hund darf mit — bitte vorab anfragen. Für die zusätzliche
+            Reinigung berechnen wir einen Aufpreis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AUSSTATTUNG ===================== -->
+  <section id="ausstattung">
+    <div class="wrap">
+      <p class="eyebrow">Ausstattung</p>
+      <h2>Was Sie vorfinden</h2>
+      <p class="sec-intro">Bettwäsche und Handtücher liegen bereit, Seife, Shampoo und
+        Duschgel ebenso. Auch Spülmittel und Geschirrspültabs sind da. Sie brauchen nur
+        Ihren Koffer.</p>
+      <div class="amen">
+        <div>
+          <h3>Küche</h3>
+          <ul>
+            <li>Backofen und Kochfeld</li>
+            <li>Großer Kühlschrank mit Gefrierteil</li>
+            <li>Mikrowelle</li>
+            <li>Filterkaffeemaschine</li>
+            <li>CoffeeB von Café Royal: Kaffeekugeln statt Kapseln, kompostierbar</li>
+            <li>Wasserkocher und Toaster</li>
+            <li>Geschirr, Gläser, Besteck</li>
+            <li>Spülmaschine</li>
+            <li>Spülmittel und Geschirrspültabs</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Bad</h3>
+          <ul>
+            <li>Badewanne mit Dusche</li>
+            <li>Waschtrockner (9 kg waschen, 6 kg trocknen)</li>
+            <li>Wäscheständer</li>
+            <li>Handtücher inklusive</li>
+            <li>Seife, Shampoo und Duschgel</li>
+            <li>Fön</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Wohnen und Schlafen</h3>
+          <ul>
+            <li>2 Zimmer, davon ein Wohnschlafzimmer</li>
+            <li>4 Betten, einzeln oder als Doppelbett</li>
+            <li>Bettwäsche inklusive</li>
+            <li>Esstisch für vier Personen</li>
+            <li>2 Smart-TVs mit MagentaTV, einer je Zimmer</li>
+            <li>Balkon, vom Wohnschlafzimmer aus</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Praktisches</h3>
+          <ul>
+            <li>WLAN kostenfrei</li>
+            <li>Selbst-Check-in per Schlüsselbox</li>
+            <li>Kostenlose Parkbuchten vor dem Haus</li>
+            <li>Garderobe im Flur</li>
+            <li>Feuerlöscher</li>
+            <li>Nichtraucher-Apartment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIE ===================== -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Galerie</p>
+      <h2>Ein Blick in das Apartment</h2>
+      <div class="gallery">
+        <figure><img loading="lazy" src="bilder/zimmer1-essplatz.jpg" alt="Wohnschlafzimmer mit zwei Betten und Essplatz am Fenster"></figure>
+        <figure><img loading="lazy" src="bilder/zimmer2-einzelbetten.jpg" alt="Zweites Schlafzimmer mit zwei Einzelbetten"></figure>
+        <figure><img loading="lazy" src="bilder/zimmer2-doppelbett.jpg" alt="Zweites Schlafzimmer, Betten als Doppelbett zusammengestellt"></figure>
+        <figure><img loading="lazy" src="bilder/essbereich.jpg" alt="Essbereich mit Tisch, Stühlen und Fernseher"></figure>
+        <figure><img loading="lazy" src="bilder/kueche.jpg" alt="Küche mit Backofen, Kochfeld und Arbeitsfläche"></figure>
+        <figure><img loading="lazy" src="bilder/kueche-geraete.jpg" alt="Mikrowelle, Kaffeemaschine und Toaster in der Küche"></figure>
+        <figure><img loading="lazy" src="bilder/flur.jpg" alt="Flur mit Garderobe und Blick in die Zimmer"></figure>
+        <figure><img loading="lazy" src="bilder/balkon-essplatz.jpg" alt="Essplatz am Fenster mit Blick auf den Balkon"></figure>
+        <figure><img loading="lazy" src="bilder/balkon.jpg" alt="Balkon mit zwei Sesseln und Blick ins Grüne"></figure>
+        <figure><img loading="lazy" src="bilder/bad.jpg" alt="Bad mit Waschbecken und Spiegel"></figure>
+        <figure><img loading="lazy" src="bilder/bad-dusche.jpg" alt="Badewanne mit Dusche"></figure>
+        <figure><img loading="lazy" src="bilder/waschmaschine.jpg" alt="Waschtrockner im Bad"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LAGE ===================== -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Lage und Anfahrt</p>
+        <h2>Nah dran, ohne mitten drin zu sein</h2>
+        <p class="sec-intro">Seelze liegt westlich von Hannover, direkt an der
+          S-Bahn-Strecke und mit kurzem Weg zur A2. Wer in Hannover arbeitet, spart
+          sich die Stadtpreise — und steht trotzdem schneller im Zentrum als aus
+          manchem Stadtteil.</p>
+        <p class="sec-intro">Supermärkte, Bäcker und Restaurants erreichen Sie zu Fuß;
+          das nächste Lokal liegt rund 350 Meter entfernt.</p>
+        <p class="sec-intro" style="font-size:0.92rem">Die genaue Adresse erhalten Sie
+          mit der Buchungsbestätigung.</p>
+      </div>
+      <ul class="kv">
+        <li><span>S-Bahn Letter</span><span>900 m</span></li>
+        <li><span>Hauptbahnhof Hannover</span><span>12 Min mit der S-Bahn</span></li>
+        <li><span>Flughafen Hannover</span><span>9 km</span></li>
+        <li><span>Messegelände Hannover</span><span>18 km</span></li>
+        <li><span>Herrenhäuser Gärten</span><span>5 km</span></li>
+        <li><span>Continental Limmer</span><span>4,6 km</span></li>
+        <li><span>Restaurant, Bäcker</span><span>ab 350 m</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== KONDITIONEN ===================== -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Preise und Konditionen</p>
+        <h2>Klar gerechnet</h2>
+        <p class="sec-intro">Der Preis richtet sich nach Saison und Aufenthaltsdauer:
+          Je länger Sie bleiben, desto günstiger wird die Nacht. Zu Messezeiten in
+          Hannover gelten Sonderpreise. Für Firmen erstellen wir gern ein Angebot
+          über den gesamten Zeitraum.</p>
+        <div class="btn-row"><a href="#anfrage" class="btn">Angebot anfragen</a></div>
+      </div>
+      <ul class="kv">
+        <li><span>Personen</span><span>max. 4</span></li>
+        <li><span>Preis pro Nacht</span><span>ab 55 €</span></li>
+        <li><span>7 Nächte</span><span>ab 385 €</span></li>
+        <li><span>Mindestaufenthalt</span><span>3 Nächte</span></li>
+        <li><span>Endreinigung</span><span>65 €</span></li>
+        <li><span>Haustier</span><span>15 € Aufpreis</span></li>
+        <li><span>Anreise</span><span>ab 16 Uhr, Schlüsselbox</span></li>
+        <li><span>Abreise</span><span>bis 11 Uhr</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== GUT ZU WISSEN ===================== -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Gut zu wissen</p>
+      <h2>Damit es keine Überraschungen gibt</h2>
+      <p class="sec-intro">Wir sagen lieber vorher, was Sie erwartet, als hinterher zu erklären.</p>
+      <div class="tiles">
+        <div class="tile tile-note">
+          <h4>Verkehrsgünstig heißt auch hörbar</h4>
+          <p>Die gute Anbindung hat einen Preis: Bahnlinie und Straße sind zu hören.
+            Wer empfindlich schläft, findet im Schlafzimmer Ohrstöpsel bereit.</p>
+        </div>
+        <div class="tile tile-note">
+          <h4>Freies Parken vor dem Haus</h4>
+          <p>Rund um das Haus liegen öffentliche Parkbuchten. Das Parken ist frei und
+            kostet nichts, die Buchten sind aber nicht reserviert. In der Regel finden
+            Sie direkt vor dem Haus einen Platz.</p>
+        </div>
+        <div class="tile tile-note">
+          <h4>Ruhe ab 22 Uhr</h4>
+          <p>Zwischen 22 und 7 Uhr gilt Nachtruhe. Nichtraucher-Apartment, keine
+            Feiern — dafür entspannte Nachbarn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ANFRAGE ===================== -->
+  <section id="anfrage">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Anfrage</p>
+        <h2>Verfügbarkeit anfragen</h2>
+        <p class="sec-intro">Schreiben Sie uns Ihren Wunschzeitraum. Sie erhalten in der
+          Regel innerhalb von 24 Stunden eine Rückmeldung mit Verfügbarkeit und Preis —
+          bei Firmenanfragen gleich als Angebot.</p>
+
+        <!-- ============================================================
+             HOSTAWAY-BUCHUNGSSTRECKE
+             Dieser Kasten füllt sich von allein, sobald der Schalter
+             unten im <script> auf true steht. Hier nichts von Hand
+             ändern — der Kalender wird erst nach Einwilligung geladen.
+             ============================================================ -->
+        <div id="buchung">
+          <div class="booking-slot">
+            <b>Platz für die Online-Buchung</b>
+            <p>Hier kommt die Hostaway-Buchungsstrecke hinein, sobald das Apartment dort
+              angelegt ist. Bis dahin läuft alles über das Formular.</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-card" id="anfrageForm">
+        <div class="row-2">
+          <div class="field"><label for="name">Name</label>
+            <input id="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="firma">Firma (optional)</label>
+            <input id="firma" type="text" autocomplete="organization"></div>
+        </div>
+        <div class="field"><label for="email">E-Mail</label>
+          <input id="email" type="email" autocomplete="email" required></div>
+        <div class="row-2">
+          <div class="field"><label for="von">Anreise</label><input id="von" type="date"></div>
+          <div class="field"><label for="bis">Abreise</label><input id="bis" type="date"></div>
+        </div>
+        <div class="row-2">
+          <div class="field"><label for="pers">Personen</label>
+            <input id="pers" type="number" min="1" max="4" value="1"></div>
+          <div class="field"><label for="betten">Betten</label>
+            <select id="betten">
+              <option>Einzelbetten</option>
+              <option>ein Doppelbett</option>
+              <option>egal</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="msg">Nachricht</label>
+          <textarea id="msg" rows="3" placeholder="Anlass der Reise, Fragen, Wünsche …"></textarea></div>
+        <button type="submit" class="btn" style="width:100%">Anfrage senden</button>
+        <p class="form-note">Die Anfrage öffnet sich in Ihrem E-Mail-Programm.
+          Lieber direkt schreiben? <a href="mailto:support@urbanhomerentals.net">support@urbanhomerentals.net</a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div>
+      <b>Apartment Seelze bei Hannover</b><br>
+      Möbliert wohnen auf Zeit in Seelze bei Hannover<br>
+      <a href="mailto:support@urbanhomerentals.net">support@urbanhomerentals.net</a>
+    </div>
+    <div style="text-align:right">
+      <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
+      <a href="datenschutz.html">Datenschutz</a>
+      <!-- erscheint erst, wenn die Buchungsstrecke läuft: Einwilligung ändern -->
+      <span id="cookieZeile" hidden> &nbsp;·&nbsp;
+        <button type="button" class="linkbtn" id="cookieLink">Cookie-Einstellungen</button>
+      </span><br>
+      <span style="font-size:0.85rem">Auch buchbar über Booking.com und Airbnb</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Einwilligungsbanner. Bleibt unsichtbar, solange die Buchungsstrecke aus ist. -->
+<section class="consent" id="consent" aria-label="Einwilligung zum Buchungskalender">
+  <div class="consent-inner">
+    <h2>Buchungskalender laden?</h2>
+    <p>Für die Online-Buchung binden wir den Kalender unseres Buchungssystems Hostaway
+      ein. Beim Laden werden Ihre IP-Adresse und Browserdaten an Hostaway übertragen,
+      und es werden Cookies gesetzt, die den Buchungsvorgang zusammenhalten. Ohne Ihre
+      Zustimmung passiert nichts davon — anfragen können Sie auch dann per Formular
+      oder E-Mail. Sie können Ihre Wahl jederzeit im Fuß der Seite ändern.
+      Näheres in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    <div class="consent-btns">
+      <button type="button" class="c-yes" id="cJa">Kalender laden</button>
+      <button type="button" class="c-no" id="cNein">Ohne Kalender fortfahren</button>
+    </div>
+  </div>
+</section>
+
+<script src="buchung.js"></script>
+<script>
+  // Anfrageformular -> E-Mail vorbereiten (kein Server nötig)
+  document.getElementById('anfrageForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return (document.getElementById(id) || {}).value || '—'; };
+    var to = 'support@urbanhomerentals.net';
+    var subj = 'Anfrage Apartment Seelze (' + v('von') + ' bis ' + v('bis') + ')';
+    var body =
+      'Name: ' + v('name') + '\n' +
+      'Firma: ' + v('firma') + '\n' +
+      'E-Mail: ' + v('email') + '\n' +
+      'Anreise: ' + v('von') + '\n' +
+      'Abreise: ' + v('bis') + '\n' +
+      'Personen: ' + v('pers') + '\n' +
+      'Betten: ' + v('betten') + '\n\n' +
+      'Nachricht:\n' + v('msg');
+    window.location.href = 'mailto:' + to +
+      '?subject=' + encodeURIComponent(subj) +
+      '&body=' + encodeURIComponent(body);
+  });
+
+  /* Der Schalter für die Buchungsstrecke steht in buchung.js —
+     eine Datei, die auch die Datenschutzerklärung liest. */
+  (function () {
+    if (!BUCHUNG.AKTIV) { return; }          // alles bleibt aus
+
+    var SCHLUESSEL = 'buchungskalender';     // merkt sich 'ja' oder 'nein'
+    var kasten  = document.getElementById('buchung');
+    var banner  = document.getElementById('consent');
+
+    document.getElementById('cookieZeile').hidden = false;
+    document.getElementById('cookieLink').addEventListener('click', zeigeBanner);
+    document.getElementById('cJa').addEventListener('click', function () { merke('ja'); });
+    document.getElementById('cNein').addEventListener('click', function () { merke('nein'); });
+
+    var stand = lies();
+    if (stand === 'ja') {
+      ladeKalender();
+    } else {
+      zeigeLadekarte();
+      if (stand === null) { zeigeBanner(); }  // Banner nur beim ersten Besuch
+    }
+
+    function lies() {
+      try { return localStorage.getItem(SCHLUESSEL); } catch (e) { return null; }
+    }
+    function merke(wert) {
+      try { localStorage.setItem(SCHLUESSEL, wert); } catch (e) {}
+      banner.classList.remove('show');
+      if (wert === 'ja') { ladeKalender(); } else { zeigeLadekarte(); }
+    }
+    function zeigeBanner() { banner.classList.add('show'); }
+
+    function zeigeLadekarte() {
+      kasten.innerHTML =
+        '<div class="load-card">' +
+          '<h3>Buchungskalender ansehen</h3>' +
+          '<p>Der Kalender kommt von unserem Buchungssystem Hostaway. Beim Laden ' +
+          'werden Ihre IP-Adresse und Browserdaten dorthin übertragen und Cookies ' +
+          'gesetzt. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' +
+          '<button type="button" class="btn" id="ladeJetzt">Kalender laden</button>' +
+        '</div>';
+      document.getElementById('ladeJetzt')
+              .addEventListener('click', function () { merke('ja'); });
+    }
+
+    function ladeKalender() {
+      if (!BUCHUNG.IFRAME_URL) {
+        kasten.innerHTML =
+          '<div class="booking-slot"><b>Adresse fehlt noch</b>' +
+          '<p>Die Buchungsstrecke ist eingeschaltet, aber bei IFRAME_URL steht noch ' +
+          'nichts. Siehe die Anleitung im Quelltext dieser Seite.</p></div>';
+        return;
+      }
+      var rahmen = document.createElement('iframe');
+      rahmen.src = BUCHUNG.IFRAME_URL;
+      rahmen.height = BUCHUNG.HOEHE;
+      rahmen.title = 'Buchungskalender Apartment Seelze';
+      rahmen.loading = 'lazy';
+      kasten.innerHTML = '';
+      kasten.appendChild(rahmen);
+    }
+  })();
+</script>
+</body>
+</html>
