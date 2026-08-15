@@ -6,6 +6,8 @@
 <title>Impressum · Apartment Seelze bei Hannover</title>
 <meta name="description" content="Impressum und Anbieterkennzeichnung für apartment-hannover-seelze.de.">
 <meta name="robots" content="noindex, follow">
+<link rel="alternate" hreflang="de" href="https://apartment-hannover-seelze.de/impressum.html">
+<link rel="alternate" hreflang="en" href="https://apartment-hannover-seelze.de/en/legal-notice.html">
 <!-- Der Schalter für die Buchungsstrecke, siehe buchung.js -->
 <script src="buchung.js"></script>
 <script>
@@ -55,6 +57,11 @@
   .brand small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--on-dark-muted); padding-left: 0.85rem; border-left: 1px solid rgba(255,255,255,0.25); }
   .top a.back { color: var(--gold); font-size: 0.95rem; }
+  .top-actions { display: flex; align-items: center; gap: 1rem; }
+  .lang { color: var(--on-dark-muted); text-decoration: none; font-size: 0.78rem;
+    font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+    border: 1px solid rgba(255,255,255,0.32); border-radius: 3px; padding: 0.32rem 0.62rem; }
+  .lang:hover, .lang:focus-visible { color: var(--gold); border-color: var(--gold); }
 
   main { padding: 3.2rem 0 3.8rem; }
   .card { background: var(--paper); border: 1px solid var(--line); border-radius: 6px;
@@ -83,7 +90,10 @@
       <b>Apartment Seelze</b>
       <small>bei Hannover · möbliert auf Zeit</small>
     </a>
-    <a class="back" href="index.html">Zurück zur Startseite</a>
+    <div class="top-actions">
+      <a class="lang" href="en/legal-notice.html" hreflang="en" lang="en">English</a>
+      <a class="back" href="index.html">Zurück zur Startseite</a>
+    </div>
   </div>
 </header>
 
@@ -154,6 +164,7 @@
       <span data-buchung="an"> &nbsp;·&nbsp;
         <a href="datenschutz.html#widerruf">Cookie-Einstellungen</a>
       </span><br>
+      <a href="en/legal-notice.html" hreflang="en" lang="en">English version</a><br>
       <span style="font-size:0.85rem">Auch buchbar über Booking.com und Airbnb</span>
     </div>
   </div>

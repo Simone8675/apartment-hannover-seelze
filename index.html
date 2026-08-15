@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apartment Seelze bei Hannover · Möbliert wohnen auf Zeit</title>
 <meta name="description" content="Möbliertes 55-m²-Apartment in Seelze bei Hannover. 2 Schlafzimmer, 4 Betten, eigene Küche, Waschtrockner, kostenlos parken. Für Geschäftsreisende, Montageteams und Familien.">
+<!-- Sagt Google, dass es dieselbe Seite auf Englisch gibt. x-default =
+     was jemand bekommt, dessen Sprache wir nicht kennen. -->
+<link rel="canonical" href="https://apartment-hannover-seelze.de/">
+<link rel="alternate" hreflang="de" href="https://apartment-hannover-seelze.de/">
+<link rel="alternate" hreflang="en" href="https://apartment-hannover-seelze.de/en/">
+<link rel="alternate" hreflang="x-default" href="https://apartment-hannover-seelze.de/">
 </head>
 <body>
 <style>
@@ -85,6 +91,12 @@
   .brand small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--on-dark-muted); padding-left: 0.85rem; border-left: 1px solid rgba(255,255,255,0.25); }
   .top .btn { padding: 0.55rem 1.15rem; font-size: 0.95rem; }
+  /* Sprachumschalter — bleibt auch am Handy sichtbar, wenn der Knopf verschwindet */
+  .top-actions { display: flex; align-items: center; gap: 1rem; }
+  .lang { color: var(--on-dark-muted); text-decoration: none; font-size: 0.78rem;
+    font-weight: 650; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+    border: 1px solid rgba(255,255,255,0.32); border-radius: 3px; padding: 0.32rem 0.62rem; }
+  .lang:hover, .lang:focus-visible { color: var(--gold); border-color: var(--gold); }
 
   /* ---- Abschnitte ---- */
   section { padding: 3.5rem 0; }
@@ -249,7 +261,10 @@
       <b>Apartment Seelze</b>
       <small>bei Hannover · möbliert auf Zeit</small>
     </div>
-    <a href="#anfrage" class="btn">Verfügbarkeit anfragen</a>
+    <div class="top-actions">
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+      <a href="#anfrage" class="btn">Verfügbarkeit anfragen</a>
+    </div>
   </div>
 </header>
 
@@ -592,6 +607,7 @@
       <span id="cookieZeile" hidden> &nbsp;·&nbsp;
         <button type="button" class="linkbtn" id="cookieLink">Cookie-Einstellungen</button>
       </span><br>
+      <a href="en/" hreflang="en" lang="en">English version</a><br>
       <span style="font-size:0.85rem">Auch buchbar über Booking.com und Airbnb</span>
     </div>
   </div>
