@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apartment-hannover-seelze.de/sitemap.xml
