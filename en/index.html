@@ -73,6 +73,9 @@
   "inLanguage": ["en", "de"]
 }
 </script>
+
+<!-- Consent for statistics (Microsoft Clarity). Loads only after the visitor agrees. -->
+<script src="../einwilligung.js" defer></script>
 </head>
 <body>
 <style>
@@ -718,8 +721,9 @@
     var kasten  = document.getElementById('buchung');
     var banner  = document.getElementById('consent');
 
-    document.getElementById('cookieZeile').hidden = false;
-    document.getElementById('cookieLink').addEventListener('click', zeigeBanner);
+    /* The footer link "Cookie settings" belongs to the statistics consent
+       (einwilligung.js). Anyone who declined the calendar keeps the
+       "Load the booking calendar" card and can agree there. */
     document.getElementById('cJa').addEventListener('click', function () { merke('ja'); });
     document.getElementById('cNein').addEventListener('click', function () { merke('nein'); });
 

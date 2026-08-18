@@ -77,6 +77,9 @@
   "inLanguage": ["de", "en"]
 }
 </script>
+
+<!-- Zustimmung fuer die Statistik (Microsoft Clarity). Laedt erst nach dem "ja". -->
+<script src="einwilligung.js" defer></script>
 </head>
 <body>
 <style>
@@ -728,8 +731,9 @@
     var kasten  = document.getElementById('buchung');
     var banner  = document.getElementById('consent');
 
-    document.getElementById('cookieZeile').hidden = false;
-    document.getElementById('cookieLink').addEventListener('click', zeigeBanner);
+    /* Der Fuss-Link "Cookie-Einstellungen" gehoert zur Statistik-Einwilligung
+       (einwilligung.js). Wer den Kalender abgelehnt hat, bekommt an seiner
+       Stelle dauerhaft die Karte "Kalender laden" und kann dort zustimmen. */
     document.getElementById('cJa').addEventListener('click', function () { merke('ja'); });
     document.getElementById('cNein').addEventListener('click', function () { merke('nein'); });
 

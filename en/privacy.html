@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · Apartment Seelze near Hannover</title>
-<meta name="description" content="Privacy notice for apartment-hannover-seelze.de. No cookies, no tracking, no external services.">
+<meta name="description" content="Privacy notice for apartment-hannover-seelze.de: which data arises, which services load only after your consent, and how to withdraw it.">
 <meta name="robots" content="noindex, follow">
 <link rel="alternate" hreflang="de" href="https://apartment-hannover-seelze.de/datenschutz.html">
 <link rel="alternate" hreflang="en" href="https://apartment-hannover-seelze.de/en/privacy.html">
@@ -16,6 +16,9 @@
     document.documentElement.className += ' buchung-an';
   }
 </script>
+
+<!-- Consent for statistics (Microsoft Clarity). Loads only after the visitor agrees. -->
+<script src="../einwilligung.js" defer></script>
 </head>
 <body>
 <style>
@@ -117,12 +120,13 @@
   <div class="wrap col">
     <p class="eyebrow">Legal</p>
     <h1>Privacy</h1>
-    <p class="lead" data-buchung="aus">This website works without cookies, without
-      tracking and without external services. Below you will find which data arises
-      nonetheless, and why.</p>
-    <p class="lead" data-buchung="an">This website does not track you. Only the booking
-      calendar comes from an outside provider — and it is loaded only once you allow it.
-      Below you will find which data arises, and why.</p>
+    <p class="lead" data-buchung="aus">This website does not follow you around the web.
+      One single service analyses how this page is used — and it is loaded only once you
+      agree. Below you will find which data arises, and why.</p>
+    <p class="lead" data-buchung="an">This website does not follow you around the web.
+      Two things come from outside providers — the usage analysis and the booking
+      calendar — and both are loaded only once you allow them. Below you will find which
+      data arises, and why.</p>
 
     <div class="note" style="margin: 0 0 2rem">
       <p>This is a translation for your convenience. The
@@ -131,17 +135,18 @@
     </div>
 
     <div class="good" data-buchung="aus">
-      <p><b>The main point first:</b> we do not set cookies. We do not embed fonts, maps,
-        videos or analytics services from third-party servers. There are no advertising
-        networks and no user profile. That is why you will find no consent banner here —
-        there is nothing to consent to.</p>
+      <p><b>The main point first:</b> we do not embed fonts, maps or videos from
+        third-party servers. There are no advertising networks and no profile about you.
+        Cookies arise in one single place: if you agree to statistics in the banner. If
+        you decline, nothing is passed to third parties — you can still use the whole
+        website and enquire as normal.</p>
     </div>
     <div class="good" data-buchung="an">
-      <p><b>The main point first:</b> we do not embed fonts, maps, videos or analytics
-        services from third-party servers. There are no advertising networks, no user
-        profile and no analysis of your behaviour. Cookies exist in one single place:
-        the booking calendar — and it only loads once you agree. If you decline, nothing
-        is transferred; you can still enquire using the form or by email.</p>
+      <p><b>The main point first:</b> we do not embed fonts, maps or videos from
+        third-party servers. There are no advertising networks and no profile about you.
+        Cookies arise in two places: statistics and the booking calendar — both only
+        after you agree, and each asked separately. If you decline, nothing is
+        transferred; you can still enquire using the form or by email.</p>
     </div>
 
     <h2>Controller</h2>
@@ -194,11 +199,53 @@
       retention periods of six and ten years respectively apply to invoices and
       receipts.</p>
 
+    <h2 id="einwilligung">Consent and cookies</h2>
+    <p>On your first visit we ask you, through a banner at the bottom of the page,
+      whether you allow statistics. Nothing is loaded and no cookie is set beforehand.
+      “Only necessary” is just as quick to click as “I agree” — both buttons are the
+      same size and sit side by side.</p>
+    <p>Your decision itself — a “yes” or a “no” — is remembered by your browser in its
+      local storage (entry “statistik-einwilligung”), so that the banner does not
+      reappear on every page you open. This entry never leaves your device and contains
+      nothing about you. It is strictly necessary under section 25(2) no. 2 TDDDG and
+      therefore requires no consent. If you clear the site data in your browser, it is
+      gone.</p>
+
+    <h3>Statistics: Microsoft Clarity</h3>
+    <p>If you agree, we use Microsoft Clarity, a web analytics service provided by
+      Microsoft Ireland Operations Limited, One Microsoft Place, South County Business
+      Park, Leopardstown, Dublin 18, Ireland.</p>
+    <p>Clarity sets cookies or comparable technologies and records how this website is
+      used — for example mouse movements, clicks and scrolling behaviour, as well as the
+      heatmaps and session recordings derived from them. This shows us which sections are
+      read and where visitors give up, so that we can make the page clearer.</p>
+    <p>Data may also be transferred to Microsoft servers in the United States. Microsoft
+      Corporation is certified under the EU-US Data Privacy Framework; the transfer is
+      based on Article 45 GDPR in conjunction with the adequacy decision of the European
+      Commission, and additionally on standard contractual clauses under Article 46
+      GDPR.</p>
+    <p>The legal basis for storing and reading the cookies is your consent under
+      section 25(1) TDDDG, and for the subsequent processing of your data,
+      Article 6(1)(a) GDPR. Consent is voluntary; without it you can use the website in
+      full. Further details are in
+      <a href="https://privacy.microsoft.com/en-gb/privacystatement" rel="noopener">Microsoft’s
+      privacy statement</a>.</p>
+
+    <h3>Withdrawing consent</h3>
+    <p>You can change your decision at any time: through the <b>Cookie settings</b> link
+      at the foot of every page — or directly here. Withdrawal takes effect for the
+      future; what was transferred beforehand is unaffected.</p>
+    <p><button type="button" class="btn-widerruf" id="statistikWiderrufBtn">Withdraw
+      consent now</button>
+      <span id="statistikWiderrufOk" hidden> &nbsp;Done. Statistics will no longer be
+      loaded.</span></p>
+
     <div data-buchung="an">
-      <h2>Consent and cookies</h2>
-      <p>This website sets no cookies of its own accord. Cookies only arise if you load
-        the booking calendar — it comes from our booking system and needs them to hold
-        your selections together during the booking process.</p>
+      <h2>Consent for the booking calendar</h2>
+      <p>The booking calendar needs cookies of its own to hold your selections together
+        during the booking process. It comes from our booking system and is therefore
+        asked separately from statistics: agreeing to statistics does not automatically
+        mean agreeing to the calendar.</p>
       <p>That is why we ask beforehand. Only when you click "Load calendar" is a
         connection to that provider established at all. If you click "Continue without
         calendar", nothing happens — you can still enquire about the apartment using the
@@ -207,22 +254,15 @@
         section 25(1) TDDDG, and for the subsequent processing of your data,
         Article 6(1)(a) GDPR.</p>
 
-      <h3 id="widerruf">Withdrawing consent</h3>
-      <p>You can change your decision at any time: through the <b>Cookie settings</b>
-        link at the foot of the home page — or directly here. After withdrawal the
-        calendar is no longer loaded. Withdrawal takes effect for the future; what was
-        transferred beforehand is unaffected.</p>
+      <h3 id="widerruf">Withdrawing calendar consent</h3>
+      <p>This decision too can be changed at any time — here, or in the booking section
+        of the home page. After withdrawal the calendar is no longer loaded. Withdrawal
+        takes effect for the future; what was transferred beforehand is unaffected. Your
+        decision is remembered locally in the same way as described above.</p>
       <p><button type="button" class="btn-widerruf" id="widerrufBtn">Withdraw consent
         now</button>
         <span id="widerrufOk" hidden> &nbsp;Done. The booking calendar will no longer be
         loaded.</span></p>
-
-      <h3>What is stored without consent</h3>
-      <p>Your decision itself — a "yes" or a "no" — is remembered by your browser in its
-        local storage, so that we do not have to ask you again on every visit. This entry
-        never leaves your device and contains nothing about you. It is strictly necessary
-        under section 25(2) no. 2 TDDDG and therefore requires no consent. If you clear
-        the site data in your browser, it is gone.</p>
 
       <h2>Online booking</h2>
       <p>Online booking runs through our booking system <b>Hostaway</b>. It is operated by
@@ -291,10 +331,9 @@
       particular when the booking engine is added.</p>
 
     <div class="note">
-      <p data-buchung="aus"><b>Prepared:</b> the sections on consent, cookies and online
-        booking are already written. They appear automatically as soon as the booking
-        engine is switched on. All that remains to fill in is the payment service
-        provider.</p>
+      <p data-buchung="aus"><b>Prepared:</b> the sections on online booking are already
+        written. They appear automatically as soon as the booking engine is switched on.
+        All that remains to fill in is the payment service provider.</p>
       <p data-buchung="an"><b>Still to be filled in:</b> the payment service provider in
         the "Online booking" section (marked in gold).</p>
       <p>This notice reflects the current state of the website and has been prepared with
@@ -312,10 +351,8 @@
     </div>
     <div style="text-align:right">
       <a href="index.html">Home</a> &nbsp;·&nbsp;
-      <a href="legal-notice.html">Legal notice</a>
-      <span data-buchung="an"> &nbsp;·&nbsp;
-        <a href="#widerruf">Cookie settings</a>
-      </span><br>
+      <a href="legal-notice.html">Legal notice</a> &nbsp;·&nbsp;
+      <a href="#einwilligung">Cookie settings</a><br>
       <a href="../datenschutz.html" hreflang="de" lang="de">Deutsche Fassung</a><br>
       <span style="font-size:0.85rem">Also bookable on Booking.com and Airbnb</span>
     </div>
@@ -327,10 +364,6 @@
      script in the head. All that is left here is the withdrawal button. */
   (function () {
     if (typeof BUCHUNG === 'undefined' || !BUCHUNG.AKTIV) { return; }
-
-    document.querySelector('meta[name="description"]').setAttribute('content',
-      'Privacy notice for apartment-hannover-seelze.de. No tracking, no analytics. ' +
-      'Cookies only in the booking calendar, and only after consent.');
 
     var knopf = document.getElementById('widerrufBtn');
     knopf.addEventListener('click', function () {

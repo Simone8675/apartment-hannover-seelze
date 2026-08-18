@@ -10,18 +10,19 @@
    AKTIV: false   (heutiger Zustand)
      · Im Buchungsbereich steht der Hinweiskasten "Platz für die
        Online-Buchung".
-     · Kein Cookie-Banner.
-     · Die Seite lädt nichts von fremden Servern.
-     · Die Datenschutzerklärung sagt: keine Cookies, kein Banner.
+     · Kein Kalender, keine Kalender-Cookies.
+
+   HINWEIS: Die Statistik (Microsoft Clarity) hat mit diesem
+   Schalter nichts zu tun. Sie steckt in einer eigenen Datei,
+   einwilligung.js, und wird getrennt abgefragt.
 
    AKTIV: true
      · Der Kalender von Hostaway wird eingebunden — aber erst,
        nachdem der Besucher zugestimmt hat.
-     · Banner, Ladekarte und der Link "Cookie-Einstellungen"
-       erscheinen von allein.
+     · Kalender-Banner und Ladekarte erscheinen von allein.
      · Die Datenschutzerklärung schaltet die Abschnitte
-       "Einwilligung und Cookies" und "Online-Buchung" frei und
-       nimmt den Satz "wir setzen keine Cookies" heraus.
+       "Einwilligung für den Buchungskalender" und
+       "Online-Buchung" frei.
 
    ---------------------------------------------------------------
    SO WIRD EINGESCHALTET

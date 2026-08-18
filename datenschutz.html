@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutz · Apartment Seelze bei Hannover</title>
-<meta name="description" content="Datenschutzerklärung für apartment-hannover-seelze.de. Keine Cookies, kein Tracking, keine externen Dienste.">
+<meta name="description" content="Datenschutzerklärung für apartment-hannover-seelze.de: welche Daten anfallen, welche Dienste erst nach Ihrer Einwilligung laden und wie Sie diese jederzeit widerrufen.">
 <meta name="robots" content="noindex, follow">
 <link rel="alternate" hreflang="de" href="https://apartment-hannover-seelze.de/datenschutz.html">
 <link rel="alternate" hreflang="en" href="https://apartment-hannover-seelze.de/en/privacy.html">
@@ -16,6 +16,9 @@
     document.documentElement.className += ' buchung-an';
   }
 </script>
+
+<!-- Zustimmung fuer die Statistik (Microsoft Clarity). Laedt erst nach dem "ja". -->
+<script src="einwilligung.js" defer></script>
 </head>
 <body>
 <style>
@@ -120,25 +123,27 @@
   <div class="wrap col">
     <p class="eyebrow">Rechtliches</p>
     <h1>Datenschutz</h1>
-    <p class="lead" data-buchung="aus">Diese Website kommt ohne Cookies, ohne Tracking
-      und ohne externe Dienste aus. Nachfolgend steht, welche Daten trotzdem anfallen
-      und warum.</p>
-    <p class="lead" data-buchung="an">Diese Website verfolgt Sie nicht. Nur der
-      Buchungskalender kommt von einem fremden Anbieter — und der wird erst geladen,
-      wenn Sie es erlauben. Nachfolgend steht, welche Daten anfallen und warum.</p>
+    <p class="lead" data-buchung="aus">Diese Website verfolgt Sie nicht durchs Netz.
+      Ein einziger Dienst wertet aus, wie diese Seite genutzt wird — und der wird erst
+      geladen, wenn Sie zustimmen. Nachfolgend steht, welche Daten anfallen und warum.</p>
+    <p class="lead" data-buchung="an">Diese Website verfolgt Sie nicht durchs Netz.
+      Zwei Dinge kommen von fremden Anbietern — die Nutzungsauswertung und der
+      Buchungskalender — und beide werden erst geladen, wenn Sie es erlauben.
+      Nachfolgend steht, welche Daten anfallen und warum.</p>
 
     <div class="good" data-buchung="aus">
-      <p><b>Das Wichtigste vorweg:</b> Wir setzen keine Cookies. Wir binden keine
-        Schriftarten, Karten, Videos oder Analysedienste von fremden Servern ein.
-        Es gibt keine Werbenetzwerke und kein Nutzerprofil. Deshalb finden Sie hier
-        auch kein Zustimmungsbanner — es gibt nichts zuzustimmen.</p>
+      <p><b>Das Wichtigste vorweg:</b> Wir binden keine Schriftarten, Karten oder
+        Videos von fremden Servern ein. Es gibt keine Werbenetzwerke und kein Profil
+        über Sie. Cookies entstehen an einer einzigen Stelle: wenn Sie im Banner der
+        Statistik zustimmen. Lehnen Sie ab, wird nichts an Dritte übertragen — die
+        Website können Sie trotzdem vollständig nutzen und ganz normal anfragen.</p>
     </div>
     <div class="good" data-buchung="an">
-      <p><b>Das Wichtigste vorweg:</b> Wir binden keine Schriftarten, Karten, Videos
-        oder Analysedienste von fremden Servern ein. Es gibt keine Werbenetzwerke,
-        kein Nutzerprofil und keine Auswertung Ihres Verhaltens. Cookies gibt es nur
-        an einer einzigen Stelle: im Buchungskalender — und der lädt erst, wenn Sie
-        zustimmen. Lehnen Sie ab, wird nichts übertragen; anfragen können Sie dann
+      <p><b>Das Wichtigste vorweg:</b> Wir binden keine Schriftarten, Karten oder
+        Videos von fremden Servern ein. Es gibt keine Werbenetzwerke und kein Profil
+        über Sie. Cookies entstehen an zwei Stellen: bei der Statistik und im
+        Buchungskalender — beide erst nach Ihrer Zustimmung, und beide getrennt
+        voneinander. Lehnen Sie ab, wird nichts übertragen; anfragen können Sie
         weiterhin per Formular oder E-Mail.</p>
     </div>
 
@@ -196,11 +201,54 @@
       Rechnungen und Belege die handels- und steuerrechtlichen Fristen von sechs
       beziehungsweise zehn Jahren.</p>
 
+    <h2 id="einwilligung">Einwilligung und Cookies</h2>
+    <p>Beim ersten Besuch fragen wir Sie über einen Banner am unteren Seitenrand, ob
+      Sie die Statistik erlauben. Vorher wird nichts geladen und kein Cookie gesetzt.
+      „Nur notwendige“ ist dabei genauso schnell geklickt wie „Einverstanden“ — beide
+      Knöpfe sind gleich groß und stehen nebeneinander.</p>
+    <p>Ihre Entscheidung selbst — also ein „ja“ oder „nein“ — merkt sich Ihr Browser im
+      lokalen Speicher (Eintrag „statistik-einwilligung“), damit der Banner nicht bei
+      jedem Seitenwechsel erneut erscheint. Diese Angabe verlässt Ihr Gerät nicht und
+      enthält nichts über Sie. Sie ist nach § 25 Abs. 2 Nr. 2 TDDDG unbedingt
+      erforderlich und braucht deshalb keine Einwilligung. Löschen Sie die Websitedaten
+      in Ihrem Browser, ist sie weg.</p>
+
+    <h3>Statistik: Microsoft Clarity</h3>
+    <p>Sofern Sie zustimmen, nutzen wir Microsoft Clarity, einen Webanalyse-Dienst der
+      Microsoft Ireland Operations Limited, One Microsoft Place, South County Business
+      Park, Leopardstown, Dublin 18, Irland.</p>
+    <p>Clarity setzt Cookies beziehungsweise vergleichbare Technologien und erfasst, wie
+      diese Website genutzt wird — zum Beispiel Mausbewegungen, Klicks und
+      Scrollverhalten sowie daraus erstellte Heatmaps und Sitzungsaufzeichnungen. Wir
+      sehen dadurch, welche Abschnitte gelesen werden und an welcher Stelle Besucher
+      abbrechen, und können die Seite verständlicher gestalten.</p>
+    <p>Dabei können Daten auch an Server von Microsoft in den USA übertragen werden. Die
+      Microsoft Corporation ist unter dem EU-US Data Privacy Framework zertifiziert; die
+      Übermittlung stützt sich auf Art. 45 DSGVO in Verbindung mit dem
+      Angemessenheitsbeschluss der Europäischen Kommission, ergänzend auf
+      Standardvertragsklauseln nach Art. 46 DSGVO.</p>
+    <p>Rechtsgrundlage für das Speichern und Auslesen der Cookies ist Ihre Einwilligung
+      nach § 25 Abs. 1 TDDDG, für die anschließende Verarbeitung Ihrer Daten
+      Art. 6 Abs. 1 lit. a DSGVO. Die Einwilligung ist freiwillig; ohne sie können Sie
+      die Website in vollem Umfang nutzen. Weitere Angaben stehen in der
+      <a href="https://privacy.microsoft.com/de-de/privacystatement" rel="noopener">Datenschutzerklärung
+      von Microsoft</a>.</p>
+
+    <h3>Einwilligung widerrufen</h3>
+    <p>Sie können Ihre Entscheidung jederzeit ändern: über den Link
+      <b>Cookie-Einstellungen</b> im Fuß jeder Seite — oder direkt hier. Der Widerruf
+      wirkt für die Zukunft; was vorher übertragen wurde, bleibt davon unberührt.</p>
+    <p><button type="button" class="btn-widerruf" id="statistikWiderrufBtn">Einwilligung
+      jetzt widerrufen</button>
+      <span id="statistikWiderrufOk" hidden> &nbsp;Erledigt. Die Statistik wird nicht
+      mehr geladen.</span></p>
+
     <div data-buchung="an">
-      <h2>Einwilligung und Cookies</h2>
-      <p>Von sich aus setzt diese Website keine Cookies. Cookies entstehen nur, wenn
-        Sie den Buchungskalender laden — er stammt von unserem Buchungssystem und
-        braucht sie, um Ihre Auswahl während des Buchungsvorgangs zusammenzuhalten.</p>
+      <h2>Einwilligung für den Buchungskalender</h2>
+      <p>Der Buchungskalender braucht eigene Cookies, um Ihre Auswahl während des
+        Buchungsvorgangs zusammenzuhalten. Er stammt von unserem Buchungssystem und
+        wird deshalb getrennt von der Statistik abgefragt: Wer der Statistik zustimmt,
+        stimmt damit nicht automatisch dem Kalender zu.</p>
       <p>Deshalb fragen wir vorher. Erst wenn Sie auf „Kalender laden" klicken, wird
         überhaupt eine Verbindung zu diesem Anbieter aufgebaut. Klicken Sie auf
         „Ohne Kalender fortfahren", passiert nichts — Sie können das Apartment
@@ -209,22 +257,16 @@
         Einwilligung nach § 25 Abs. 1 TDDDG, für die anschließende Verarbeitung
         Ihrer Daten Art. 6 Abs. 1 lit. a DSGVO.</p>
 
-      <h3 id="widerruf">Einwilligung widerrufen</h3>
-      <p>Sie können Ihre Entscheidung jederzeit ändern: über den Link
-        <b>Cookie-Einstellungen</b> im Fuß der Startseite — oder direkt hier. Nach dem
-        Widerruf wird der Kalender nicht mehr geladen. Der Widerruf wirkt für die
-        Zukunft; was vorher übertragen wurde, bleibt davon unberührt.</p>
+      <h3 id="widerruf">Kalender-Einwilligung widerrufen</h3>
+      <p>Auch diese Entscheidung können Sie jederzeit ändern — hier, oder im
+        Buchungsbereich der Startseite. Nach dem Widerruf wird der Kalender nicht mehr
+        geladen. Der Widerruf wirkt für die Zukunft; was vorher übertragen wurde,
+        bleibt davon unberührt. Ihre Entscheidung merkt sich Ihr Browser genauso lokal
+        wie oben beschrieben.</p>
       <p><button type="button" class="btn-widerruf" id="widerrufBtn">Einwilligung
         jetzt widerrufen</button>
         <span id="widerrufOk" hidden> &nbsp;Erledigt. Der Buchungskalender wird nicht
         mehr geladen.</span></p>
-
-      <h3>Was ohne Einwilligung gespeichert wird</h3>
-      <p>Ihre Entscheidung selbst — also ein „ja" oder „nein" — merkt sich Ihr Browser
-        im lokalen Speicher, damit wir Sie nicht bei jedem Besuch erneut fragen. Diese
-        Angabe verlässt Ihr Gerät nicht und enthält nichts über Sie. Sie ist nach
-        § 25 Abs. 2 Nr. 2 TDDDG unbedingt erforderlich und braucht deshalb keine
-        Einwilligung. Löschen Sie die Websitedaten in Ihrem Browser, ist sie weg.</p>
 
       <h2>Online-Buchung</h2>
       <p>Die Online-Buchung läuft über unser Buchungssystem <b>Hostaway</b>. Betreiberin
@@ -293,10 +335,9 @@
       insbesondere mit dem Einbau der Buchungsstrecke.</p>
 
     <div class="note">
-      <p data-buchung="aus"><b>Vorbereitet:</b> Die Abschnitte zu Einwilligung, Cookies
-        und Online-Buchung sind bereits geschrieben. Sie erscheinen automatisch, sobald
-        die Buchungsstrecke eingeschaltet wird. Auszufüllen bleibt dann nur der
-        Zahlungsdienstleister.</p>
+      <p data-buchung="aus"><b>Vorbereitet:</b> Die Abschnitte zur Online-Buchung sind
+        bereits geschrieben. Sie erscheinen automatisch, sobald die Buchungsstrecke
+        eingeschaltet wird. Auszufüllen bleibt dann nur der Zahlungsdienstleister.</p>
       <p data-buchung="an"><b>Noch auszufüllen:</b> der Zahlungsdienstleister
         im Abschnitt „Online-Buchung" (golden markiert).</p>
       <p>Diese Erklärung passt zum heutigen Stand der Website und ist sorgfältig
@@ -314,10 +355,8 @@
     </div>
     <div style="text-align:right">
       <a href="index.html">Startseite</a> &nbsp;·&nbsp;
-      <a href="impressum.html">Impressum</a>
-      <span data-buchung="an"> &nbsp;·&nbsp;
-        <a href="#widerruf">Cookie-Einstellungen</a>
-      </span><br>
+      <a href="impressum.html">Impressum</a> &nbsp;·&nbsp;
+      <a href="#einwilligung">Cookie-Einstellungen</a><br>
       <a href="en/privacy.html" hreflang="en" lang="en">English version</a><br>
       <span style="font-size:0.85rem">Auch buchbar über Booking.com und Airbnb</span>
     </div>
@@ -329,10 +368,6 @@
      das Skript im Kopf setzt. Hier bleibt nur der Widerrufsknopf. */
   (function () {
     if (typeof BUCHUNG === 'undefined' || !BUCHUNG.AKTIV) { return; }
-
-    document.querySelector('meta[name="description"]').setAttribute('content',
-      'Datenschutzerklärung für apartment-hannover-seelze.de. Kein Tracking, ' +
-      'keine Analysedienste. Cookies nur im Buchungskalender, und nur nach Zustimmung.');
 
     var knopf = document.getElementById('widerrufBtn');
     knopf.addEventListener('click', function () {
