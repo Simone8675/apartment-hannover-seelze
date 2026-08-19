@@ -218,6 +218,30 @@
   .amen ul { list-style: none; margin: 0; padding: 0; }
   .amen li { font-size: 0.95rem; padding: 0.4rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
 
+
+
+
+
+  /* pikto:start */
+  /* ---- Piktogramme: Ausstattung auf einen Blick ----
+     Dunkles Band mit 16 Zeichnungen. Die Zeichnungen selbst stehen als
+     Vorlage ("symbol") direkt ueber dem Band im Text, jede wird per <use>
+     aufgerufen. Aendern lassen sie sich in
+     "Claude Projekte/whats-inside-seelze/bau.py". */
+  .pikto-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+  .pikto { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.8rem 0.9rem;
+    background: var(--dark); border-radius: 6px; padding: 2rem 1.4rem; margin: 1.4rem 0 0.9rem; }
+  .pikto-item { text-align: center; }
+  .pikto-ic { width: 2.7rem; height: 2.7rem; color: var(--gold);
+    display: block; margin: 0 auto 0.6rem; }
+  .pikto-item span { display: block; font-size: 0.78rem; font-weight: 650;
+    letter-spacing: 0.04em; color: var(--on-dark); line-height: 1.35;
+    overflow-wrap: break-word; }
+  .pikto-note { font-size: 0.88rem; color: var(--muted); margin: 0 0 1.9rem; }
+  @media (max-width: 1000px) { .pikto { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .pikto { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem 0.4rem; } }
+  /* pikto:end */
+
   /* ---- Gallery ---- */
   .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin-top: 1.3rem; }
   .gallery figure { margin: 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
@@ -439,6 +463,154 @@
       <p class="sec-intro">Bed linen and towels are waiting for you, as are soap, shampoo
         and shower gel. Washing-up liquid and dishwasher tablets are there too. All you
         need is your suitcase.</p>
+      <!-- pikto:start -->
+<svg class="pikto-defs" aria-hidden="true" focusable="false"><defs>
+<symbol id="ic-schluessel" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="7.5"/>
+        <circle cx="16" cy="16" r="2.6"/>
+        <path d="M21.4 21.4 38 38"/>
+        <path d="M29 29 32.6 25.4"/>
+        <path d="M33.4 33.4 37 29.8"/></symbol>
+<symbol id="ic-wlan" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.4 22.9a22 22 0 0 1 31.2 0"/>
+        <path d="M13.4 27.9a15 15 0 0 1 21.2 0"/>
+        <path d="M18.3 32.8a8 8 0 0 1 11.4 0"/>
+        <circle cx="24" cy="38.5" r="2.1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-tv" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="26" rx="2.5"/>
+        <path d="M24 35v5"/>
+        <path d="M17 40h14"/></symbol>
+<symbol id="ic-parken" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 33v-6.5l4-1 3.5-6.7A3 3 0 0 1 15.2 17h17.6a3 3 0 0 1 2.7 1.8L39 25.5l4 1V33"/>
+        <path d="M9 25.5h30"/>
+        <path d="M24 17.5v8"/>
+        <circle cx="14.5" cy="33" r="3.5"/>
+        <circle cx="33.5" cy="33" r="3.5"/>
+        <path d="M5 33h5.5"/>
+        <path d="M18.5 33h11"/>
+        <path d="M37.5 33H43"/></symbol>
+<symbol id="ic-backofen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="5" width="34" height="38" rx="2.5"/>
+        <path d="M7 16h34"/>
+        <circle cx="13" cy="10.5" r="1.6"/>
+        <circle cx="19" cy="10.5" r="1.6"/>
+        <path d="M26 10.5h9"/>
+        <path d="M11 19.5h26"/>
+        <rect x="12" y="22" width="24" height="16" rx="1.5"/></symbol>
+<symbol id="ic-mikrowelle" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="40" height="28" rx="2.5"/>
+        <rect x="8" y="14" width="22" height="20" rx="1.5"/>
+        <path d="M34 16h6"/>
+        <path d="M34 20h6"/>
+        <path d="M34 24h6"/>
+        <circle cx="37" cy="30" r="2.5"/></symbol>
+<symbol id="ic-kuehlschrank" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="4" width="26" height="40" rx="2.5"/>
+        <path d="M11 18h26"/>
+        <path d="M32 8.5v5"/>
+        <path d="M32 22v6"/>
+        <path d="M19 7.6v6.8"/>
+        <path d="M16 9.3 22 12.7"/>
+        <path d="M22 9.3 16 12.7"/></symbol>
+<symbol id="ic-spuelmaschine" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="32" height="40" rx="2.5"/>
+        <path d="M8 14h32"/>
+        <circle cx="13.5" cy="9" r="1.1" fill="currentColor" stroke="none"/>
+        <circle cx="18" cy="9" r="1.1" fill="currentColor" stroke="none"/>
+        <path d="M28 9h8"/>
+        <path d="M13 21h8l-1.2 11h-5.6z"/>
+        <circle cx="29" cy="27" r="6"/>
+        <circle cx="29" cy="27" r="2.6"/></symbol>
+<symbol id="ic-kaffee" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h22v8a11 11 0 0 1-22 0z"/>
+        <path d="M34 19h3a4.5 4.5 0 0 1 0 9h-3"/>
+        <path d="M7 39h34"/>
+        <path d="M18 12c2-2.4-2-4 0-6.4"/>
+        <path d="M26 12c2-2.4-2-4 0-6.4"/></symbol>
+<symbol id="ic-waschmaschine" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="32" height="40" rx="2.5"/>
+        <path d="M8 14h32"/>
+        <circle cx="13.5" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+        <circle cx="18" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+        <circle cx="34" cy="9" r="2.6"/>
+        <circle cx="24" cy="28" r="9.5"/>
+        <path d="M17 29q3.5-3 7 0t7 0"/></symbol>
+<symbol id="ic-trockner" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="32" height="40" rx="2.5"/>
+        <path d="M8 14h32"/>
+        <circle cx="13.5" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+        <circle cx="18" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+        <circle cx="34" cy="9" r="2.6"/>
+        <circle cx="24" cy="28" r="9.5"/>
+        <path d="M20 32.4c1.6-1.6-1.6-2.6 0-4.2s-1.6-2.6 0-4.2"/>
+        <path d="M24 32.4c1.6-1.6-1.6-2.6 0-4.2s-1.6-2.6 0-4.2"/>
+        <path d="M28 32.4c1.6-1.6-1.6-2.6 0-4.2s-1.6-2.6 0-4.2"/></symbol>
+<symbol id="ic-buegeleisen" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 36C5 29 11 24 22 24h16a5 5 0 0 1 5 5v7z"/>
+        <path d="M16 24v-6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v6"/>
+        <circle cx="16" cy="32" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="24" cy="32" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="32" cy="32" r="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-handtuecher" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="30" width="34" height="9" rx="4.5"/>
+        <circle cx="11.5" cy="34.5" r="1.5"/>
+        <rect x="9" y="20" width="30" height="9" rx="4.5"/>
+        <circle cx="13.5" cy="24.5" r="1.5"/>
+        <rect x="11" y="10" width="26" height="9" rx="4.5"/>
+        <circle cx="15.5" cy="14.5" r="1.5"/></symbol>
+<symbol id="ic-bettwaesche" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 33v-7h38v7"/>
+        <path d="M5 26v-6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v6"/>
+        <path d="M15 26v-2a3 3 0 0 1 3-3h22a3 3 0 0 1 3 3v2"/>
+        <path d="M5 33v3.5"/>
+        <path d="M43 33v3.5"/></symbol>
+<symbol id="ic-shampoo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="19" y="6" width="10" height="6" rx="1.5"/>
+        <path d="M21.5 12v4"/>
+        <path d="M26.5 12v4"/>
+        <rect x="13" y="16" width="22" height="26" rx="4"/>
+        <path d="M13 24h22"/>
+        <path d="M13 32h22"/></symbol>
+<symbol id="ic-seife" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="26" width="27" height="14" rx="4"/>
+        <path d="M10 31c3.5-2 9-2 12.5 0"/>
+        <circle cx="35" cy="17" r="3.6"/>
+        <circle cx="41" cy="25" r="2.2"/>
+        <circle cx="28" cy="12" r="2.4"/></symbol>
+<symbol id="ic-balkon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15h36"/>
+        <path d="M10 15v20"/>
+        <path d="M38 15v20"/>
+        <path d="M17 19v16"/>
+        <path d="M24 19v16"/>
+        <path d="M31 19v16"/>
+        <path d="M10 19h28"/>
+        <path d="M4 35h40"/>
+        <path d="M7 40h34"/></symbol>
+<symbol id="ic-stauraum" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="5" width="30" height="36" rx="2"/>
+        <path d="M24 5v36"/>
+        <path d="M21 20v5"/>
+        <path d="M27 20v5"/>
+        <path d="M13 41v4"/>
+        <path d="M35 41v4"/></symbol>
+<symbol id="ic-pfote" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="11.5" cy="21" rx="4" ry="5.2" transform="rotate(-22 11.5 21)"/>
+        <ellipse cx="20" cy="14.5" rx="4.2" ry="5.6"/>
+        <ellipse cx="29" cy="14.5" rx="4.2" ry="5.6"/>
+        <ellipse cx="37" cy="21" rx="4" ry="5.2" transform="rotate(22 37 21)"/>
+        <ellipse cx="24.3" cy="33.5" rx="10.5" ry="8.5"/></symbol>
+<symbol id="ic-nichtraucher" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/>
+        <path d="M11.3 36.7 36.7 11.3"/>
+        <rect x="11" y="25.5" width="23" height="5" rx="1.5"/>
+        <path d="M28.5 25.5v5"/>
+        <path d="M11 22c2-2-1-3.5 0-5.5"/></symbol>
+</defs></svg>
+      <div class="pikto">
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-schluessel"/></svg><span>Self check-in</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-wlan"/></svg><span>Wi-Fi</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-tv"/></svg><span>Smart TV</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-parken"/></svg><span>Free parking</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-backofen"/></svg><span>Oven</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-mikrowelle"/></svg><span>Microwave</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-kuehlschrank"/></svg><span>Fridge with freezer</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-spuelmaschine"/></svg><span>Dishwasher</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-kaffee"/></svg><span>Coffee machine</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-waschmaschine"/></svg><span>Washing machine</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-trockner"/></svg><span>Dryer</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-buegeleisen"/></svg><span>Iron</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-handtuecher"/></svg><span>Towels</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-bettwaesche"/></svg><span>Bed linen</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-shampoo"/></svg><span>Shampoo</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-seife"/></svg><span>Soap</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-balkon"/></svg><span>Balcony</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-stauraum"/></svg><span>Storage</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-pfote"/></svg><span>Dogs on request</span></div>
+        <div class="pikto-item"><svg class="pikto-ic" aria-hidden="true"><use href="#ic-nichtraucher"/></svg><span>Non-smoking</span></div>
+      </div>
+      <p class="pikto-note">Washing and drying is done by one washer-dryer.</p>
+      <!-- pikto:end -->
       <div class="amen">
         <div>
           <h3>Kitchen</h3>
